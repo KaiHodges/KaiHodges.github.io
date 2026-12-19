@@ -102,9 +102,9 @@ nav a:hover { text-decoration: underline; }
 .button:focus-visible { outline-color: #fff; }
 
 #map { display: block; width: 100%; }
-#map line { stroke: #8fa4f5; stroke-width: 2; }
+#map path { fill: none; stroke: #8fa4f5; stroke-width: 2; }
 #map circle { fill: #fff; }
-#map line.dead { stroke: var(--coral); stroke-dasharray: 5 6; }
+#map path.dead { stroke: var(--coral); stroke-dasharray: 5 6; }
 #map circle.dead { fill: var(--blue); stroke: var(--coral); stroke-width: 4; }
 
 figcaption { margin-top: 12px; font-size: 15px; text-align: center; }

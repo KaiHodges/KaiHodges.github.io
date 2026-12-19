@@ -1,0 +1,192 @@
+[
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/about",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/blog",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/contact",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/events",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/guides",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/menu",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/",
+    "to": "http://localhost:8080/shop",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/about",
+    "to": "http://localhost:8080/about/history",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/about",
+    "to": "http://localhost:8080/about/press",
+    "status": "404"
+  },
+  {
+    "from": "http://localhost:8080/about",
+    "to": "http://localhost:8080/about/team",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/about/history",
+    "to": "http://localhost:8080/blog/new-roaster",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog",
+    "to": "http://localhost:8080/blog/archive",
+    "status": "404"
+  },
+  {
+    "from": "http://localhost:8080/blog",
+    "to": "http://localhost:8080/blog/autumn-menu",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog",
+    "to": "http://localhost:8080/blog/cold-brew",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog",
+    "to": "http://localhost:8080/blog/new-roaster",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog",
+    "to": "http://localhost:8080/blog/opening-day",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog/autumn-menu",
+    "to": "http://localhost:8080/menu/pastries",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog/cold-brew",
+    "to": "http://localhost:8080/guides/filter",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/blog/new-roaster",
+    "to": "http://localhost:8080/shop/beans",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/contact",
+    "to": "http://localhost:8080/contact/hours",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/events",
+    "to": "http://localhost:8080/events/latte-art",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/events",
+    "to": "http://localhost:8080/events/tasting",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/events/latte-art",
+    "to": "http://localhost:8080/guides/espresso",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides",
+    "to": "http://localhost:8080/guides/espresso",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides",
+    "to": "http://localhost:8080/guides/filter",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides",
+    "to": "http://localhost:8080/guides/grinding",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides",
+    "to": "http://localhost:8080/guides/water",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides/espresso",
+    "to": "http://localhost:8080/guides/grinding",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/guides/grinding",
+    "to": "http://localhost:8080/shop/grinders",
+    "status": "404"
+  },
+  {
+    "from": "http://localhost:8080/menu",
+    "to": "http://localhost:8080/menu/coffee",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/menu",
+    "to": "http://localhost:8080/menu/lunch",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/menu",
+    "to": "http://localhost:8080/menu/pastries",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/menu",
+    "to": "http://localhost:8080/menu/specials",
+    "status": "404"
+  },
+  {
+    "from": "http://localhost:8080/menu",
+    "to": "http://localhost:8080/menu/tea",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/menu/coffee",
+    "to": "http://localhost:8080/shop/beans",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/shop",
+    "to": "http://localhost:8080/shop/beans",
+    "status": "200"
+  },
+  {
+    "from": "http://localhost:8080/shop",
+    "to": "http://localhost:8080/shop/grinders",
+    "status": "404"
+  },
+  {
+    "from": "http://localhost:8080/shop",
+    "to": "http://localhost:8080/shop/mugs",
+    "status": "200"
+  }
+]
