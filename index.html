@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kai Hodges</title>
+    <meta name="description" content="Kai Hodges is a Computer Science and Engineering student at KTH, interested in backend, distributed systems and ML/AI infrastructure.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath stroke='%231c3fd4' stroke-width='3' d='M8 24 16 8l9 12'/%3E%3Cg fill='%231c3fd4'%3E%3Ccircle cx='16' cy='8' r='6'/%3E%3Ccircle cx='8' cy='24' r='5'/%3E%3Ccircle cx='25' cy='21' r='5'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <header class="blue">
+      <div class="inner hero">
+        <nav aria-label="Main">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="intro">
+          <h1>Kai Hodges</h1>
+          <p>I'm a third-year Computer Science and Engineering student at KTH in Stockholm, interested in backend, distributed systems and ML/AI infrastructure.</p>
+          <p><strong>I'm looking for a software engineering internship for summer 2027.</strong></p>
+          <a class="button" href="mailto:kai.w.hodges@gmail.com">Email me</a>
+        </div>
+        <figure>
+          <!-- Drawn by index.js -->
+          <svg id="map" viewBox="0 0 600 600" role="img" aria-label="Illustration of a website as a network of linked pages, with a few dead links marked"></svg>
+          <figcaption>A website as my crawler sees it, with <span>dead links</span> marked.</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main class="inner">
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <article>
+          <div>
+            <h3><a href="https://github.com/KaiHodges/dead-links-webscraper">Concurrent dead-link crawler</a></h3>
+            <p class="meta">Go</p>
+          </div>
+          <p>Crawls a site with 16 worker goroutines and reports every broken link and where it appears. An unbounded queue between the workers prevents deadlock, and each page is fetched only once.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3><a href="https://github.com/KaiHodges/DTEK-Tetris-Project">Tetris on a RISC-V FPGA</a></h3>
+            <p class="meta">C, RISC-V assembly</p>
+          </div>
+          <p>Playable Tetris running on KTH's DTEK-V board with no operating system or standard library, built in a team of two. I wrote the VGA graphics layer, with double-buffered rendering and a custom bitmap font, and added interrupt-driven input.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3><a href="https://github.com/KaiHodges/go-API">REST API</a></h3>
+            <p class="meta">Go, chi, Logrus</p>
+          </div>
+          <p>An authenticated endpoint with authorization middleware, consistent JSON errors and HTTP tests. Storage sits behind a Go interface, so the mock database can be replaced without touching the handlers.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3><a href="https://github.com/KaiHodges/todolist-CLI">Command-line task manager</a></h3>
+            <p class="meta">Go, Cobra, SQLite</p>
+          </div>
+          <p>Add, list, complete and delete tasks from the terminal. All SQL is kept in its own package and uses prepared statements.</p>
+        </article>
+      </section>
+
+      <section id="experience">
+        <h2>Experience and education</h2>
+
+        <article>
+          <div>
+            <h3>Teaching assistant, KTH</h3>
+            <p class="meta">November 2026 to present</p>
+          </div>
+          <p>I supervise first-year labs in Programming Techniques (DD1310), where I help students debug their code, explain concepts and examine assignments.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3>Corporate relations, Datasektionen</h3>
+            <p class="meta">October 2026 to present</p>
+          </div>
+          <p>I contact companies and negotiate sponsorship agreements for KTH's Computer Science student chapter.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3>Intern, ABB Robotics and FACC Solutions</h3>
+            <p class="meta">Spring and autumn 2023</p>
+          </div>
+          <p>At ABB in Sweden, I analysed workplace processes in a team of three and proposed efficiency and safety improvements. At FACC in Slovakia, I analysed production and material flows and presented a technical report to management.</p>
+        </article>
+
+        <article>
+          <div>
+            <h3>M.Sc. in Engineering, KTH</h3>
+            <p class="meta">2024 to 2029 (expected)</p>
+          </div>
+          <p>Computer Science and Engineering, with a B.Sc. in 2027. Courses include operating systems, parallel and concurrent programming, algorithms and database technology.</p>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl>
+          <div><dt>Languages</dt><dd>Go, C, Python, Java, SQL, basic RISC-V assembly</dd></div>
+          <div><dt>Tools</dt><dd>Git, Linux, PostgreSQL, SQLite, REST APIs</dd></div>
+          <div><dt>Spoken</dt><dd>Swedish and English, both native</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer id="contact" class="blue">
+      <div class="inner">
+        <h2>Get in touch</h2>
+        <a class="email" href="mailto:kai.w.hodges@gmail.com">kai.w.hodges@gmail.com</a>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/kai-hodges">LinkedIn</a>
+          <a href="https://github.com/KaiHodges">GitHub</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
